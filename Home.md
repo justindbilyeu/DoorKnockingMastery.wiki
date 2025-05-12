@@ -1,8 +1,4 @@
-Here’s the **GitHub Wiki-formatted** version of your **Door Knocking Mastery** guide, optimized for direct posting to `https://github.com/justindbilyeu/SCSSRS/wiki/Doorknocking-Mastery`.  
 
----  
-
-```markdown
 # **Door Knocking Mastery: Central Texas Roofing Sales Guide (May 2025)**  
 **Confidential**: For SCSSRS team use only. Do not distribute publicly.  
 
@@ -138,6 +134,4 @@ Welcome to the **Door Knocking Mastery** guide, a strategic resource for SCSSRS 
 4. **Blitz storm-hit ZIPs** (78628, 78664) within 48 hrs.  
 
 **Let’s hit $1M by December!** 🚀  
-```
-
 ---
